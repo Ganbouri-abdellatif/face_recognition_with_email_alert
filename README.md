@@ -44,21 +44,6 @@ Press Q to stop the camera.
 
 All detections saved in face_recognition_log.json.
 
-📂 File Structure
-face-recognition-system/
-│
-├─ LICENSE                   # MIT License
-├─ README.md                 # Project description
-├─ requirements.txt          # Python dependencies
-├─ face_recognition_log.json # Detection log
-├─ settings.json             # Saved email & settings
-└─ src/                      # Python source code
-   ├─ main.py                # Start the app
-   ├─ settings.py            # Save/load settings
-   ├─ face_utils.py          # Face recognition helpers
-   ├─ email_utils.py         # Email alert functions
-   └─ logger.py              # Logging detected faces
-
 🔒 Security
 
 Never push your Gmail password to GitHub.
